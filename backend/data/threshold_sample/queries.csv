@@ -1,0 +1,6 @@
+id,text,relevant_ids
+"q-001","Find documents about fruit and related concepts.","doc-0001,doc-0002,doc-0003"
+"q-002","Find documents about programming languages.","doc-0004,doc-0005,doc-0006"
+"q-003","Find documents about Postgres and vector storage.","doc-0007,doc-0008,doc-0009"
+"q-004","Find documents about OCR and scanned PDFs.","doc-0010,doc-0014,doc-0015"
+"q-005","Find documents about embeddings and cosine similarity.","doc-0012,doc-0013"
